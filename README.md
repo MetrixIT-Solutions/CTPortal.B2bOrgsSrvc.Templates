@@ -1,0 +1,1 @@
+# CTPortal.B2bOrgsSrvc.Templates
