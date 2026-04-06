@@ -1,0 +1,30 @@
+{
+    "license": "Copyright (C) SkillworksIT Solutions Pvt Ltd - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skillworks IT <contact@skillworksit.com>, Aug 2024",
+    "mongoDBConnection": "mongodb://localhost:27017/ctp_b2b_tempts",
+
+    "senderMail": "skillworksit@gmail.com",
+    "senderMailPswd": "nvkldrtevztbkvyv",
+    "smtp": "smtp.gmail.com",
+    "smtpPort": 465,
+    "from": "NoReply<skillworksit@gmail.com>",
+    "jwtSecretKey": "CTP!&J*$D@-kv^NPa6ter$|Dev",
+    "criptoTokenKey": "AK17!&J*$D@^N|Ctp@B2b#Apkv22|Dev",
+    "dbSecretKey": "CtpDB@AK17!&*$D@^N|B2B#A22kv|Dev",
+
+    "lclPath": "temp-docs",
+    "awsAccessKey": "AKIAZEHQA5VLHXOHWBUI",
+    "awsSecretKey": "${AWS_SECRET_ACCESS_KEY}",
+    "awsRegion": "us-east-1",
+    "awsBucketName": "ctp.devtest",
+    "awsS3Bucket": "https://s3.us-east-1.amazonaws.com/ctp.devtest/",
+    "awsS3Cklst": "checklist",
+
+    "ssnApi": "http://localhost:3401/ctpb2b/v1/users/auth-user/session",
+    "roleApi": "http://localhost:3403/ctpb2b/v1/rolesaccess/role-user",
+    "tCountApi": "http://localhost:3411/ctpb2b/v1/eusr/lead/template/count",
+    "tapprApi": "http://localhost:3411/ctpb2b/v1/eusr/lead/template/approve",
+    "h1bTCountApi": "http://localhost:3431/ctpb2b/v1/eusr/h1bpetition/template/count",
+    "oflTCountApi": "http://localhost:3432/ctpb2b/v1/eusr/ofrltr/template/count",
+
+    "apiHost": "http://localhost:3406/"
+}
